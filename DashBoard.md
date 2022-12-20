@@ -1,13 +1,4 @@
 <pre>
-
-<html>
-</head>
-<body>
-<h1>Dashboard</h1>
-
-</body>
-</html>
-
 dashboard
 
 root@microk8s:~# microk8s enable dashboard dns
